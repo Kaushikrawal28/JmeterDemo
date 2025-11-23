@@ -1,0 +1,41 @@
+name: JMeter Load Test Pipeline
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+
+jobs:
+  load-test:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Setup Java Development Kit (JDK)
+        uses: actions/setup-java@v3
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Install Apache JMeter
+        run: |
+          wget https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz
+          tar -xzf apache-jmeter-5.6.3.tgz
+          echo "JMETER_HOME=$PWD/apache-jmeter-5.6.3" >> $GITHUB_ENV
+          echo "$PWD/apache-jmeter-5.6.3/bin" >> $GITHUB_PATH
+
+      - name: Run JMeter Test (Flipkart Scenario)
+        run: |
+          # Running in non-GUI mode (-n), using test plan (-t), outputting results (-l)
+          jmeter -n -t flipkart_load_test.jmx -l results.csv
+
+      - name: Upload Test Results (CSV)
+        if: always() # Upload even if test fails
+        uses: actions/upload-artifact@v3
+        with:
+          name: jmeter-results
+          path: results.csv
