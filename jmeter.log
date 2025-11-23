@@ -1,0 +1,99 @@
+2025-11-23 20:23:45,886 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-11-23 20:23:45,952 INFO o.a.j.JMeter: Loading user properties from: C:\Program Files\apache-jmeter-5.6.3\bin\user.properties
+2025-11-23 20:23:45,953 INFO o.a.j.JMeter: Loading system properties from: C:\Program Files\apache-jmeter-5.6.3\bin\system.properties
+2025-11-23 20:23:45,963 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-11-23 20:23:45,963 INFO o.a.j.JMeter: Version 5.6.3
+2025-11-23 20:23:45,963 INFO o.a.j.JMeter: java.version=22.0.2
+2025-11-23 20:23:45,963 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-11-23 20:23:45,963 INFO o.a.j.JMeter: os.name=Windows 11
+2025-11-23 20:23:45,964 INFO o.a.j.JMeter: os.arch=amd64
+2025-11-23 20:23:45,964 INFO o.a.j.JMeter: os.version=10.0
+2025-11-23 20:23:45,964 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-11-23 20:23:45,964 INFO o.a.j.JMeter: java.awt.headless=null
+2025-11-23 20:23:45,964 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-11-23 20:23:45,964 INFO o.a.j.JMeter: Available Processors =8
+2025-11-23 20:23:45,990 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-11-23 20:23:45,990 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-11-23 20:23:45,990 INFO o.a.j.JMeter: JMeterHome=C:\Program Files\apache-jmeter-5.6.3
+2025-11-23 20:23:45,990 INFO o.a.j.JMeter: user.dir  =C:\Users\kaush\OneDrive\Desktop\Anitgravity_Projects
+2025-11-23 20:23:45,993 INFO o.a.j.JMeter: PWD       =C:\Users\kaush\OneDrive\Desktop\Anitgravity_Projects
+2025-11-23 20:23:46,042 INFO o.a.j.JMeter: IP: 192.168.1.5 Name: KAUSHIK-PC FullName: 192.168.1.5
+2025-11-23 20:23:46,069 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2025-11-23 20:23:46,620 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
+2025-11-23 20:23:49,508 INFO o.a.j.JMeterGuiLauncher: Loading file: C:\Users\kaush\OneDrive\Desktop\Anitgravity_Projects\flipkart_load_test.jmx
+2025-11-23 20:23:49,517 INFO o.a.j.s.FileServer: Default base='C:\Users\kaush\OneDrive\Desktop\Anitgravity_Projects'
+2025-11-23 20:23:49,519 INFO o.a.j.s.FileServer: Set new base='C:\Users\kaush\OneDrive\Desktop\Anitgravity_Projects'
+2025-11-23 20:23:50,001 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-11-23 20:23:50,073 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-11-23 20:23:50,084 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-11-23 20:23:50,090 INFO o.a.j.s.SaveService: Loading file: C:\Users\kaush\OneDrive\Desktop\Anitgravity_Projects\flipkart_load_test.jmx
+2025-11-23 20:23:50,180 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2025-11-23 20:23:50,190 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2025-11-23 20:23:50,219 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-23 20:23:50,219 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-23 20:23:50,219 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-23 20:23:50,219 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-11-23 20:23:50,220 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-11-23 20:23:50,220 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-11-23 20:23:50,277 INFO o.a.j.s.FileServer: Set new base='C:\Users\kaush\OneDrive\Desktop\Anitgravity_Projects'
+2025-11-23 20:23:51,105 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-11-23 20:23:51,105 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-11-23 20:23:51,105 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-11-23 20:23:51,105 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-11-23 20:24:47,426 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-11-23 20:24:47,429 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-23 20:24:47,429 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-11-23 20:24:47,431 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-11-23 20:24:47,431 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-11-23 20:24:47,526 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2025-11-23 20:24:47,586 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Flipkart Shoppers
+2025-11-23 20:24:47,587 INFO o.a.j.e.StandardJMeterEngine: Starting 5 threads for group Flipkart Shoppers.
+2025-11-23 20:24:47,588 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-11-23 20:24:47,589 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=5 ramp-up=2 delayedStart=false
+2025-11-23 20:24:47,602 INFO o.a.j.t.JMeterThread: Thread started: Flipkart Shoppers 1-1
+2025-11-23 20:24:47,603 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-11-23 20:24:47,603 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-11-23 20:24:47,996 INFO o.a.j.t.JMeterThread: Thread started: Flipkart Shoppers 1-2
+2025-11-23 20:24:48,403 INFO o.a.j.t.JMeterThread: Thread started: Flipkart Shoppers 1-3
+2025-11-23 20:24:48,515 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = KAUSHIK-PC
+2025-11-23 20:24:48,521 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-11-23 20:24:48,635 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-11-23 20:24:48,640 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-11-23 20:24:48,641 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-11-23 20:24:48,801 INFO o.a.j.t.JMeterThread: Thread started: Flipkart Shoppers 1-4
+2025-11-23 20:24:48,813 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2025-11-23 20:24:48,819 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-11-23 20:24:48,819 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-11-23 20:24:49,198 INFO o.a.j.t.JMeterThread: Thread started: Flipkart Shoppers 1-5
+2025-11-23 20:24:58,441 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019100116286405550535620992074813074490368334769153418371; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:07 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=laptop (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:24:59,942 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970123000139148448400948762869401817222336324481432963957577; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:06 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=laptop (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:01,588 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970382400072201129095178273777551788834356373458770986685930; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:06 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=laptop (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:01,835 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970123000139148448400948762869401817222336324481432963957577; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:11 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/mobiles-mobile-phones-store (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:02,481 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019100116286405550535620992074813074490368334769153418371; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:12 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/mobiles-mobile-phones-store (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:04,200 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019200056379561011448576104162728345095200184431237006356; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:06 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=laptop (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:04,806 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970382400072201129095178273777551788834356373458770986685930; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:15 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/mobiles-mobile-phones-store (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:05,648 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970382400072201129095178273777551788834356373458770986685930; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:15 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=iphone+15 (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:05,755 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970382400072201129095178273777551788834356373458770986685930; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:16 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/viewcart (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:05,757 INFO o.a.j.t.JMeterThread: Thread is done: Flipkart Shoppers 1-5
+2025-11-23 20:25:05,757 INFO o.a.j.t.JMeterThread: Thread finished: Flipkart Shoppers 1-5
+2025-11-23 20:25:07,310 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019200056379561011448576104162728345095200184431237006356; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:17 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/mobiles-mobile-phones-store (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:08,176 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970123000139148448400948762869401817222336324481432963957577; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:16 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=iphone+15 (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:08,552 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970123000139148448400948762869401817222336324481432963957577; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:18 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/viewcart (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:08,553 INFO o.a.j.t.JMeterThread: Thread is done: Flipkart Shoppers 1-4
+2025-11-23 20:25:08,553 INFO o.a.j.t.JMeterThread: Thread finished: Flipkart Shoppers 1-4
+2025-11-23 20:25:09,845 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019100116286405550535620992074813074490368334769153418371; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:19 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=iphone+15 (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:10,121 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970230000232795007378068253444726511998894130440804935197374; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:19 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=laptop (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:10,194 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019100116286405550535620992074813074490368334769153418371; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:20 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/viewcart (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:10,196 INFO o.a.j.t.JMeterThread: Thread is done: Flipkart Shoppers 1-1
+2025-11-23 20:25:10,197 INFO o.a.j.t.JMeterThread: Thread finished: Flipkart Shoppers 1-1
+2025-11-23 20:25:10,849 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019200056379561011448576104162728345095200184431237006356; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:20 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=iphone+15 (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:12,492 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970230000232795007378068253444726511998894130440804935197374; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:22 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/mobiles-mobile-phones-store (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:12,698 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970019200056379561011448576104162728345095200184431237006356; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:21 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/viewcart (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:12,701 INFO o.a.j.t.JMeterThread: Thread is done: Flipkart Shoppers 1-2
+2025-11-23 20:25:12,702 INFO o.a.j.t.JMeterThread: Thread finished: Flipkart Shoppers 1-2
+2025-11-23 20:25:17,255 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970230000232795007378068253444726511998894130440804935197374; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:27 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/search?q=iphone+15 (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:17,392 INFO o.a.j.p.h.c.HC4CookieHandler: Not storing invalid cookie: <T=TI176390970230000232795007378068253444726511998894130440804935197374; Max-Age=31536000; Domain=flipkart.net; Path=/; Expires=Mon, 23 Nov 2026 14:55:27 GMT; Secure; SameSite=None> for URL https://www.flipkart.com/viewcart (Illegal 'domain' attribute "flipkart.net". Domain of origin: "www.flipkart.com")
+2025-11-23 20:25:17,393 INFO o.a.j.t.JMeterThread: Thread is done: Flipkart Shoppers 1-3
+2025-11-23 20:25:17,393 INFO o.a.j.t.JMeterThread: Thread finished: Flipkart Shoppers 1-3
+2025-11-23 20:25:17,394 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-11-23 20:25:17,394 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
